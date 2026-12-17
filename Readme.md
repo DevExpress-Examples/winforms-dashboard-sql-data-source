@@ -6,7 +6,7 @@
 <!-- default badges end -->
 # Dashboard for WinForms - How to Bind a Dashboard to an SQL Data Source at Runtime
 
-This example shows how to bind a dashboard to a Microsoft Access database (MS SQL Server, XML file). For this, create a [DashboardSqlDataSource](https://docs.devexpress.com/Dashboard/DevExpress.DashboardCommon.DashboardSqlDataSource) instance and specify connection parameters.
+This example shows how to bind a dashboard to a SQLite database (MS SQL Server, XML file). For this, create a [DashboardSqlDataSource](https://docs.devexpress.com/Dashboard/DevExpress.DashboardCommon.DashboardSqlDataSource) instance and specify connection parameters.
 
 ![screenshot](images/screenshot.png)
 

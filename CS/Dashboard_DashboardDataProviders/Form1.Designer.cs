@@ -48,7 +48,7 @@
             this.ClientSize = new System.Drawing.Size(1000, 570);
             this.Controls.Add(this.dashboardDesigner1);
             this.Name = "Form1";
-            this.Text = "Dashboard Bound to MS Access Database";
+            this.Text = "Dashboard Bound to SQLite Database";
             ((System.ComponentModel.ISupportInitialize)(this.dashboardDesigner1)).EndInit();
             this.ResumeLayout(false);
 

@@ -10,7 +10,7 @@ namespace Dashboard_SqlDataProvider
             InitializeComponent();
             dashboardDesigner1.CreateRibbon();
 
-            DataConnectionParametersBase connParameters = CreateConnectionParameters("MSAccess");
+            DataConnectionParametersBase connParameters = CreateConnectionParameters("SQLite");
             DashboardSqlDataSource sqlDataSource = new DashboardSqlDataSource("SQL Data Source 1", connParameters);
             sqlDataSource.Queries.Add(CreateQuery("fluent"));
             sqlDataSource.Fill();
@@ -21,10 +21,10 @@ namespace Dashboard_SqlDataProvider
         {
             switch (providerName)
             {
-                case "MSAccess":
-                    return new Access97ConnectionParameters()
+                case "SQLite":
+                    return new SQLiteConnectionParameters()
                     {
-                        FileName = @"Data\nwind.mdb"
+                        FileName = @"Data\sales-person.db"
                     };
                 case "MSSqlServer":
                     return new MsSqlConnectionParameters()
