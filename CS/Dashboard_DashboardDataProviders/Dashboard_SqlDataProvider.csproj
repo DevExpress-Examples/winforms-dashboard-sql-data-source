@@ -133,7 +133,7 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Data\nwind.mdb">
+    <Content Include="Data\sales-person.db">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="Data\sales-person.xml">
@@ -160,4 +160,9 @@
   <Target Name="AfterBuild">
   </Target>
   -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite">
+      <Version>10.0.16</Version>
+    </PackageReference>
+  </ItemGroup>
 </Project>

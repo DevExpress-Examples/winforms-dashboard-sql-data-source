@@ -10,7 +10,7 @@ Namespace Dashboard_SqlDataProvider
 			InitializeComponent()
 			dashboardDesigner1.CreateRibbon()
 
-			Dim connParameters As DataConnectionParametersBase = CreateConnectionParameters("MSAccess")
+			Dim connParameters As DataConnectionParametersBase = CreateConnectionParameters("SQLite")
 			Dim sqlDataSource As New DashboardSqlDataSource("SQL Data Source 1", connParameters)
 			sqlDataSource.Queries.Add(CreateQuery("fluent"))
 			sqlDataSource.Fill()
@@ -19,8 +19,8 @@ Namespace Dashboard_SqlDataProvider
 
 		Private Function CreateConnectionParameters(ByVal providerName As String) As DataConnectionParametersBase
 			Select Case providerName
-				Case "MSAccess"
-					Return New Access97ConnectionParameters() With {.FileName = "Data\nwind.mdb"}
+				Case "SQLite"
+					Return New SQLiteConnectionParameters() With {.FileName = "Data\sales-person.db"}
 				Case "MSSqlServer"
 					Return New MsSqlConnectionParameters() With {.ServerName = "localhost", .DatabaseName = "Northwind", .AuthorizationType = MsSqlAuthorizationType.Windows}
 				Case Else

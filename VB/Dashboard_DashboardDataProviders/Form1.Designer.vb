@@ -48,7 +48,7 @@
 			Me.ClientSize = New System.Drawing.Size(1000, 570)
 			Me.Controls.Add(Me.dashboardDesigner1)
 			Me.Name = "Form1"
-			Me.Text = "Dashboard Bound to MS Access Database"
+			Me.Text = "Dashboard Bound to SQLite Database"
 			DirectCast(Me.dashboardDesigner1, System.ComponentModel.ISupportInitialize).EndInit()
 			Me.ResumeLayout(False)
 
